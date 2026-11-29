@@ -1,7 +1,26 @@
 {
-  "version": 2,
+  "version": 3,
   "lastUpdated": "2026-11-29",
   "items": [
+    {
+      "id": "sermons_pdf_1795964114147",
+      "category": "sermons",
+      "format": "pdf",
+      "isBook": true,
+      "title": "يس",
+      "subCategory": "يسب",
+      "sourceOrAuthor": "سيب",
+      "audience": "men",
+      "ramadanDay": 0,
+      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/siyam_fatwaspdf_1795964088550.pdf",
+      "previewPdfUrl": "",
+      "fileSize": "1.35 MB",
+      "indexKeywords": "",
+      "content": "يسبس",
+      "extraBox": "",
+      "linkedBookId": "sermons_pdf_1795963823356",
+      "linkedPdfPage": 0
+    },
     {
       "id": "sermons_pdf_1795963823356",
       "category": "sermons",
