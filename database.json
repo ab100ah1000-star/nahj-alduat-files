@@ -3,6 +3,25 @@
   "lastUpdated": "2026-11-29",
   "items": [
     {
+      "id": "sermons_pdf_1795964494936",
+      "category": "sermons",
+      "format": "pdf",
+      "isBook": true,
+      "title": "ثصق",
+      "subCategory": "ثصقص",
+      "sourceOrAuthor": "ثصق",
+      "audience": "all",
+      "ramadanDay": 0,
+      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/siyam_fatwaspdf_1795964486151.pdf",
+      "previewPdfUrl": "",
+      "fileSize": "1.35 MB",
+      "indexKeywords": "",
+      "content": "",
+      "extraBox": "",
+      "linkedBookId": "",
+      "linkedPdfPage": 0
+    },
+    {
       "id": "sermons_pdf_1795964114147",
       "category": "sermons",
       "format": "pdf",
