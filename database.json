@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-11-29",
+  "items": [
+    {
+      "id": "sermons_pdf_1795963823356",
+      "category": "sermons",
+      "format": "pdf",
+      "isBook": true,
+      "title": "بيل",
+      "subCategory": "لبيس",
+      "sourceOrAuthor": "بيسل",
+      "audience": "all",
+      "ramadanDay": 0,
+      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/siyam_fatwaspdf_1795963812057.pdf",
+      "previewPdfUrl": "",
+      "fileSize": "1.35 MB",
+      "indexKeywords": "",
+      "content": "",
+      "extraBox": "",
+      "linkedBookId": "",
+      "linkedPdfPage": 0
+    }
+  ]
+}
