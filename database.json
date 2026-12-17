@@ -1,7 +1,26 @@
 {
-  "version": 6,
+  "version": 7,
   "lastUpdated": "2026-12-17",
   "items": [
+    {
+      "id": "misc_pdf_1797513698034",
+      "category": "misc",
+      "format": "pdf",
+      "isBook": true,
+      "title": "أخي الشاب كيف تواجه الشهوة",
+      "subCategory": "شهوات",
+      "sourceOrAuthor": "الشيخ محمد الدويش",
+      "audience": "all",
+      "ramadanDay": 0,
+      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/book_1797513659934.pdf",
+      "previewPdfUrl": "",
+      "fileSize": "0.38 MB",
+      "indexKeywords": "",
+      "content": "",
+      "extraBox": "",
+      "linkedBookId": "",
+      "linkedPdfPage": 0
+    },
     {
       "id": "misc_pdf_1797513351303",
       "category": "misc",
@@ -24,7 +43,8 @@
   ],
   "subCategories": {
     "misc": [
-      "شبابيات"
+      "شبابيات",
+      "شهوات"
     ]
   }
 }
