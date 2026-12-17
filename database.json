@@ -1,5 +1,30 @@
 {
   "version": 1,
   "lastUpdated": "2026-12-17",
-  "items": []
+  "items": [
+    {
+      "id": "misc_pdf_1797513351303",
+      "category": "misc",
+      "format": "pdf",
+      "isBook": true,
+      "title": "أزمات الشباب",
+      "subCategory": "شبابيات",
+      "sourceOrAuthor": "تأليف القاضي محمد أحمد كنعان",
+      "audience": "all",
+      "ramadanDay": 0,
+      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/book_1797513299331.pdf",
+      "previewPdfUrl": "",
+      "fileSize": "0.42 MB",
+      "indexKeywords": "",
+      "content": "",
+      "extraBox": "",
+      "linkedBookId": "",
+      "linkedPdfPage": 0
+    }
+  ],
+  "subCategories": {
+    "misc": [
+      "شبابيات"
+    ]
+  }
 }
