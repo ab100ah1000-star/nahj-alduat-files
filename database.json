@@ -1,20 +1,39 @@
 {
-  "version": 7,
-  "lastUpdated": "2026-12-17",
+  "version": 5,
+  "lastUpdated": "2026-12-29",
   "items": [
     {
-      "id": "misc_pdf_1797513698034",
-      "category": "misc",
+      "id": "sermons_office_1798543077716",
+      "category": "sermons",
+      "format": "office",
+      "isBook": true,
+      "title": "شهركم مبارك",
+      "subCategory": "",
+      "sourceOrAuthor": "أ.د. طالب الكثيري",
+      "audience": "men",
+      "ramadanDay": 0,
+      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/book_1798543029537.docx",
+      "previewPdfUrl": "",
+      "fileSize": "0.02 MB",
+      "indexKeywords": "شهركم مبارك",
+      "content": "",
+      "extraBox": "",
+      "linkedBookId": "",
+      "linkedPdfPage": 0
+    },
+    {
+      "id": "sermons_pdf_1797508417129",
+      "category": "sermons",
       "format": "pdf",
       "isBook": true,
-      "title": "أخي الشاب كيف تواجه الشهوة",
-      "subCategory": "شهوات",
-      "sourceOrAuthor": "الشيخ محمد الدويش",
-      "audience": "all",
+      "title": "أحكام الدماء عند النساء",
+      "subCategory": "",
+      "sourceOrAuthor": "أ.د دكتور طالب بن عمر الكثيري",
+      "audience": "women",
       "ramadanDay": 0,
-      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/book_1797513659934.pdf",
+      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/-_compressed_1797508405262.pdf",
       "previewPdfUrl": "",
-      "fileSize": "0.38 MB",
+      "fileSize": "0.63 MB",
       "indexKeywords": "",
       "content": "",
       "extraBox": "",
@@ -22,18 +41,18 @@
       "linkedPdfPage": 0
     },
     {
-      "id": "misc_pdf_1797513351303",
-      "category": "misc",
+      "id": "circles_pdf_1797507677849",
+      "category": "circles",
       "format": "pdf",
       "isBook": true,
-      "title": "أزمات الشباب",
-      "subCategory": "شبابيات",
-      "sourceOrAuthor": "تأليف القاضي محمد أحمد كنعان",
+      "title": "أول الأدب",
+      "subCategory": "الكتب العلمية",
+      "sourceOrAuthor": "أ.د طالب بن عمر الكثيري",
       "audience": "all",
       "ramadanDay": 0,
-      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/book_1797513299331.pdf",
+      "fileUrl": "https://raw.githubusercontent.com/ab100ah1000-star/nahj-alduat-files/main/files/7-________1797507973349.pdf",
       "previewPdfUrl": "",
-      "fileSize": "0.42 MB",
+      "fileSize": "1.62 MB",
       "indexKeywords": "",
       "content": "",
       "extraBox": "",
@@ -42,9 +61,8 @@
     }
   ],
   "subCategories": {
-    "misc": [
-      "شبابيات",
-      "شهوات"
+    "circles": [
+      "الكتب العلمية"
     ]
   }
 }
